@@ -28,7 +28,7 @@ dependencies {
 	constraints {
 		annotationProcessor("org.mapstruct:mapstruct-processor:1.6.3")
 		implementation("org.mapstruct:mapstruct:1.6.3")
-		implementation("io.quarkiverse.azureservices:quarkus-azure-storage-blob:1.2.5")
+		implementation("io.quarkiverse.azureservices:quarkus-azure-storage-blob:2.0.0")
 		implementation("io.quarkiverse.mcp:quarkus-mcp-server-http:2.1.0")
 
 		kapt("org.mapstruct:mapstruct-processor:1.6.3")
